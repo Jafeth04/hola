@@ -1,14 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Gimnasio FitLife</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <head>
-        <h1>Hello World</h1>
-        
-    </head>
+    <header>
+        <h1>Gimnasio vida</h1>
+        <p>¡Transforma tu cuerpo, mejora tu vida!</p>
+    </header>
+    <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="container">
+        <section class="section" id="servicios">
+            <h2>Servicios</h2>
+            <ul>
+                <li>Entrenamiento personalizado</li>
+                <li>Clases grupales (Zumba, Spinning, Yoga)</li>
+                <li>Área de pesas y cardio</li>
+                <li>Nutrición y asesoría</li>
+            </ul>
+        </section>
+        <section class="section" id="horarios">
+            <h2>Horarios</h2>
+            <table>
+                <tr><th>Día</th><th>Apertura</th><th>Cierre</th></tr>
+                <tr><td>Lunes a Viernes</td><td>6:00 am</td><td>10:00 pm</td></tr>
+                <tr><td>Sábado</td><td>8:00 am</td><td>6:00 pm</td></tr>
+                <tr><td>Domingo</td><td>8:00 am</td><td>2:00 pm</td></tr>
+            </table>
+        </section>
+        <section class="section" id="contacto">
+            <h2>Contacto</h2>
+            <form>
+                <label>Nombre:<br><input type="text" name="nombre" required></label><br><br>
+                <label>Email:<br><input type="email" name="email" required></label><br><br>
+                <label>Mensaje:<br><textarea name="mensaje" rows="4" required></textarea></label><br><br>
+                <button class="btn" type="submit">Enviar</button>
+            </form>
+        </section>
+    </div>
+    <footer>
+        &copy; 2025 Gimnasio FitLife. Todos los derechos reservados.
+    </footer>
 </body>
 </html>
